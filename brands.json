@@ -1,0 +1,12 @@
+[
+  {
+    "arabicName": "علامة تجريبية 1",
+    "englishName": "Test Brand 1",
+    "doNotIncludeInItemName": false
+  },
+  {
+    "arabicName": "علامة تجريبية 2",
+    "englishName": "Test Brand 2",
+    "doNotIncludeInItemName": true
+  }
+]

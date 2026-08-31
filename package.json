@@ -1,0 +1,11 @@
+{
+  "name": "qoot-brand-creator-tiny",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
